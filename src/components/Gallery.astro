@@ -4,6 +4,7 @@ export interface Props {
   images: Render[];
 }
 const { images } = Astro.props;
+const hayRenders = images.some((img) => img.kind !== 'foto');
 ---
 
 <div>
@@ -23,13 +24,15 @@ const { images } = Astro.props;
             class="aspect-[4/3] w-full object-cover bg-linen"
           />
           <figcaption class="pt-3 text-[14px]">
-            {img.caption} <span class="text-ink-muted">· {label(img)}</span>
+            {img.caption}{img.kind !== 'foto' && <span class="text-ink-muted"> · {label(img)}</span>}
           </figcaption>
         </figure>
       </li>
     ))}
   </ul>
-  <p class="mt-8 text-[14px] text-ink-muted max-w-2xl">
-    Proyecto en construcción. Imágenes renderizadas para comunicar la intención arquitectónica; la obra final puede variar.
-  </p>
+  {hayRenders && (
+    <p class="mt-8 text-[14px] text-ink-muted max-w-2xl">
+      Proyecto en construcción. Imágenes renderizadas para comunicar la intención arquitectónica; la obra final puede variar.
+    </p>
+  )}
 </div>

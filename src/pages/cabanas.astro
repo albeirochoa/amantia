@@ -10,7 +10,7 @@ import Split from '../components/Split.astro';
 import Gallery from '../components/Gallery.astro';
 import Faq from '../components/Faq.astro';
 import ListaApertura from '../components/ListaApertura.astro';
-import { RENDERS } from '../data/renders';
+import { FOTOS } from '../data/renders';
 
 const faqs = [
   { q: '¿Cuántas personas por cabaña?', a: 'Dos personas. Las tres cabañas están pensadas para parejas.' },
@@ -28,7 +28,7 @@ const faqs = [
   mobileCta={{ href: '#lista', label: 'Avísenme' }}
 >
   <Hero
-    image={RENDERS.habitacionVentanal}
+    image={FOTOS.habitacionVentana}
     h1="Cabañas para parejas con jacuzzi y piscina privada"
     display="Tres cabañas. Cada una, solo para dos."
     cta={{ href: '#lista', label: 'Quiero saber cuándo abren' }}
@@ -43,7 +43,7 @@ const faqs = [
     <CabinCards />
   </section>
 
-  <Split image={RENDERS.habitacionCalida} eyebrow="Qué encuentran" title="Cabaña con jacuzzi privado y piscina, solo para dos.">
+  <Split image={FOTOS.cabanaTerraza} eyebrow="Qué encuentran" title="Cabaña con jacuzzi privado y piscina, solo para dos.">
     <p>Una piscina privada al aire libre y un jacuzzi calefactado que no se comparten con nadie.</p>
     <p>Adentro: cocina, habitación con cinema privado desde la cama, baño con tina exenta y un sistema de recuperación corporal que el cuerpo agradece.</p>
   </Split>
@@ -58,9 +58,9 @@ const faqs = [
 
   <section class="shell py-24 md:py-32">
     <SectionIntro eyebrow="Interiores" title="Piedra natural, nogal y microcemento.">
-      Muro de piedra en la cocina, deck de teca bajo la tina, verde salvia detrás de la cama. Renders del diseño arquitectónico; la obra final puede variar.
+      Muro de piedra en la cocina y en el baño, madera en tono nogal y ventanales hacia la montaña.
     </SectionIntro>
-    <Gallery images={[RENDERS.habitacionDetalle, RENDERS.banoDucha, RENDERS.banoLavamanos, RENDERS.interiorPiedra, RENDERS.interiorBarra]} />
+    <Gallery images={[FOTOS.camaVistaMontana, FOTOS.banoEspejo, FOTOS.lavamanos, FOTOS.cocinetaMinibar, FOTOS.barra, FOTOS.nocheCocineta]} />
   </section>
 
   <section class="bg-navy text-bone">

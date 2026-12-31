@@ -3,7 +3,7 @@
 import Base from '../layouts/Base.astro';
 import RenderImage from '../components/RenderImage.astro';
 import ListaApertura from '../components/ListaApertura.astro';
-import { RENDERS } from '../data/renders';
+import { FOTOS } from '../data/renders';
 ---
 
 <Base
@@ -20,7 +20,7 @@ import { RENDERS } from '../data/renders';
       <p class="mt-6 font-serif italic text-[20px] text-gold-dark">La selección será privada y curada.</p>
       <a href="#lista" class="btn-primary mt-10">Pre-registrarse</a>
     </div>
-    <RenderImage image={RENDERS.portonLlegada} priority sizes="(min-width: 768px) 50vw, 100vw" class="aspect-[4/5]" />
+    <RenderImage image={FOTOS.camaVistaMontana} priority sizes="(min-width: 768px) 50vw, 100vw" class="aspect-[4/5]" />
   </section>
 
   <section class="bg-sand">

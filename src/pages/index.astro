@@ -10,7 +10,7 @@ import CabinCards from '../components/CabinCards.astro';
 import Gallery from '../components/Gallery.astro';
 import Faq from '../components/Faq.astro';
 import ListaApertura from '../components/ListaApertura.astro';
-import { RENDERS, FOTOS } from '../data/renders';
+import { FOTOS } from '../data/renders';
 import { SITE, OFICIAL } from '../data/site';
 
 const jsonLd = {
@@ -84,7 +84,7 @@ const faqs = [
     <p class="md:col-start-5 md:col-span-8 font-serif text-[26px] md:text-[36px] leading-[1.45]">{SITE.entity}</p>
   </section>
 
-  <Split image={RENDERS.terrazaNoche} eyebrow="La cabaña" title="Sin agenda. Sin interrupciones. Sin prisa.">
+  <Split image={FOTOS.nocheCabanaVerde} eyebrow="La cabaña" title="Sin agenda. Sin interrupciones. Sin prisa.">
     <p>Una piscina al aire libre y un jacuzzi calefactado que no se comparten con nadie.</p>
     <p>Cinema privado desde la cama y un sistema de recuperación corporal que el cuerpo agradece.</p>
     <a href="/cabanas/" class="link-quiet text-navy">Ver las cabañas</a>
@@ -102,12 +102,12 @@ const faqs = [
 
   <section class="shell py-24 md:py-32">
     <SectionIntro eyebrow="El proyecto" title="Japandi tropical: piedra, madera y luz cálida.">
-      Muros de piedra natural, maderas en tono nogal, pisos de microcemento y fibras naturales. Todas las imágenes de esta sección son renders del diseño arquitectónico.
+      Muros de piedra natural, maderas en tono nogal, pisos de microcemento y fibras naturales.
     </SectionIntro>
-    <Gallery images={[RENDERS.habitacionVentanal, RENDERS.banoDucha, RENDERS.interiorPiedra, RENDERS.habitacionCalida, RENDERS.banoLavamanos, RENDERS.interiorBarra]} />
+    <Gallery images={[FOTOS.camaVistaMontana, FOTOS.habitacionCompleta, FOTOS.banoEspejo, FOTOS.cocinetaLamparas, FOTOS.nocheBano, FOTOS.cabanaTerraza]} />
   </section>
 
-  <Split image={RENDERS.piscinaDia} imageSide="right" tone="dark" eyebrow="El lugar" title="Otro clima, a 90 km de Bogotá." id="lugar">
+  <Split image={FOTOS.piscinaAmanecer} imageSide="right" tone="dark" eyebrow="El lugar" title="Otro clima, a 90 km de Bogotá." id="lugar">
     <p>Días de 28 °C y noches frescas de 17 °C en la vereda Casa Vieja, Quebradanegra, a pocos kilómetros de Villeta.</p>
     <p>El café tiene origen. El pan también. Quien ordeña temprano, quien abre la tienda, la familia que cultiva el café.</p>
     <a href="/glamping-en-quebradanegra/" class="link-quiet text-bone">Dónde estamos en Quebradanegra</a>
@@ -122,7 +122,7 @@ const faqs = [
     <div>
       <p class="eyebrow">La obra hoy</p>
       <p class="mt-4 font-serif text-[26px] leading-[1.4]">En construcción.</p>
-      <p class="mt-4 text-[16px] leading-[1.8] text-ink-muted">Las tres cabañas se están terminando; la obra se estima terminar a finales de 2026. Pronto compartiremos fotos reales.</p>
+      <p class="mt-4 text-[16px] leading-[1.8] text-ink-muted">Las tres cabañas se están terminando; la obra se estima terminar a finales de 2026. Las fotos de esta página son reales, tomadas en diciembre de 2026.</p>
     </div>
     <div>
       <p class="eyebrow">Orígenes</p>

@@ -12,7 +12,7 @@ import Breadcrumbs from '../components/Breadcrumbs.astro';
 import Split from '../components/Split.astro';
 import Faq from '../components/Faq.astro';
 import ListaApertura from '../components/ListaApertura.astro';
-import { RENDERS } from '../data/renders';
+import { FOTOS } from '../data/renders';
 import { SITE, OFICIAL } from '../data/site';
 
 const mapa = `https://www.google.com/maps?q=${SITE.geo.lat},${SITE.geo.lon}`;
@@ -31,7 +31,7 @@ const faqs = [
   headerOverImage
 >
   <Hero
-    image={RENDERS.portonLlegada}
+    image={FOTOS.bancaMirador}
     h1="Glamping en Quebradanegra"
     display="En la vereda Casa Vieja, Quebradanegra."
     cta={{ href: '/cabanas/', label: 'Conocer las cabañas' }}
@@ -72,7 +72,7 @@ const faqs = [
     </div>
   </section>
 
-  <Split image={RENDERS.piscinaAtardecer} imageSide="right" eyebrow="Lo privado" title="Piscina y jacuzzi propios, en cada cabaña.">
+  <Split image={FOTOS.jacuzziPalmas} imageSide="right" eyebrow="Lo privado" title="Piscina y jacuzzi propios, en cada cabaña.">
     <p>Cada una de las tres cabañas tiene su propia piscina al aire libre y su propio jacuzzi calefactado. Desde 72 m² con terraza, para dos personas.</p>
     <a href="/cabanas/" class="link-quiet text-navy">Las tres cabañas de Amantia</a>
   </Split>

@@ -8,7 +8,7 @@ import Split from '../components/Split.astro';
 import SectionIntro from '../components/SectionIntro.astro';
 import Faq from '../components/Faq.astro';
 import ListaApertura from '../components/ListaApertura.astro';
-import { RENDERS } from '../data/renders';
+import { FOTOS } from '../data/renders';
 
 // Preguntas propias de esta página (ADR-003, enmienda 1: sin repetir en otras URLs).
 const faqs = [
@@ -25,7 +25,7 @@ const faqs = [
   headerOverImage
 >
   <Hero
-    image={RENDERS.jacuzziMontanas}
+    image={FOTOS.cabanaJacuzzi}
     h1="Glamping con jacuzzi y piscina privada"
     display="Tu propio jacuzzi. Tu propia piscina. Nadie más."
     cta={{ href: '/cabanas/', label: 'Ver las cabañas' }}
@@ -41,7 +41,7 @@ const faqs = [
     </div>
   </section>
 
-  <Split image={RENDERS.piscinaDia} imageSide="right" eyebrow="Piscina privada, no compartida" title="Glamping con piscina, solo para ustedes.">
+  <Split image={FOTOS.nocheCabanaPiscina} imageSide="right" eyebrow="Piscina privada, no compartida" title="Glamping con piscina, solo para ustedes.">
     <p>Con días de alrededor de 28 °C, la piscina es parte de la cabaña, no una zona común. Ninguna de las tres la comparte con otra.</p>
     <p>Es la diferencia que se nota: el agua es privada, como el resto de la estadía.</p>
   </Split>
@@ -61,7 +61,7 @@ const faqs = [
     </div>
   </section>
 
-  <Split image={RENDERS.habitacionVentanal} eyebrow="La cabaña" title="Todo lo demás, también para dos.">
+  <Split image={FOTOS.habitacionCompleta} eyebrow="La cabaña" title="Todo lo demás, también para dos.">
     <p>Cocina, habitación con cinema privado desde la cama, baño con tina exenta y un sistema de recuperación corporal. Tres cabañas para parejas, cada una con su propia vista.</p>
     <a href="/cabanas/" class="link-quiet text-navy">Las tres cabañas con jacuzzi y piscina privados</a>
   </Split>

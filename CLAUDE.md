@@ -78,7 +78,7 @@ Nunca commitear `.env`. Usar `.env.example` como plantilla.
 | Linen | `#E6E0D4` | Líneas finas y fondo de imágenes |
 | Dorado oscuro | `#7A5C24` | Etiquetas y acentos **sobre fondo claro** (contraste AA) |
 
-**Dirección visual (2026-10-15):** dominan los tonos claros; el navy es color de texto y solo aparece como fondo en una franja por página. Un solo botón dorado por pantalla. Las imágenes son renders del arquitecto, siempre con la etiqueta "Render".
+**Dirección visual (2026-10-15):** dominan los tonos claros; el navy es color de texto y solo aparece como fondo en una franja por página. Un solo botón dorado por pantalla. Desde el 2026-12-31 las imágenes son fotos reales (`FOTOS` en `src/data/renders.ts`, archivos en `public/images/fotos/`), sin etiqueta. Los renders que quedan (tarjetas de las 3 cabañas) llevan siempre la etiqueta "Render".
 
 ### Tipografía
 

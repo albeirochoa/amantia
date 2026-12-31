@@ -9,7 +9,7 @@ import Split from '../components/Split.astro';
 import SectionIntro from '../components/SectionIntro.astro';
 import Faq from '../components/Faq.astro';
 import ListaApertura from '../components/ListaApertura.astro';
-import { RENDERS } from '../data/renders';
+import { FOTOS } from '../data/renders';
 
 // Preguntas propias de esta página (ADR-003, enmienda 1).
 const faqs = [
@@ -27,7 +27,7 @@ const faqs = [
   headerOverImage
 >
   <Hero
-    image={RENDERS.piscinaDia}
+    image={FOTOS.cabanaAzulPiscina}
     h1="Glamping cerca a Bogotá para parejas"
     display="Noventa kilómetros. Otro clima. Otro ritmo."
     cta={{ href: '/cabanas/', label: 'Conocer las cabañas' }}
@@ -59,13 +59,13 @@ const faqs = [
     </div>
   </section>
 
-  <Split image={RENDERS.piscinaAtardecer} imageSide="right" eyebrow="Para parejas" title="Glamping para parejas, en cabañas privadas.">
+  <Split image={FOTOS.camaVistaMontana} imageSide="right" eyebrow="Para parejas" title="Glamping para parejas, en cabañas privadas.">
     <p>Tres cabañas, cada una para dos personas, con piscina al aire libre y jacuzzi calefactado propios. Un plan romántico sin zonas comunes que compartir.</p>
     <p>Adentro: cocina, habitación con cinema privado desde la cama, baño con tina exenta y un sistema de recuperación corporal.</p>
     <a href="/cabanas/" class="link-quiet text-navy">Las tres cabañas para parejas</a>
   </Split>
 
-  <Split image={RENDERS.terrazaNoche} eyebrow="Al llegar" title="Las noches son frescas. El agua, caliente.">
+  <Split image={FOTOS.nochePiscina} eyebrow="Al llegar" title="Las noches son frescas. El agua, caliente.">
     <p>A 17 °C de noche, el jacuzzi calefactado de cada cabaña hace su parte. De día, la piscina privada.</p>
     <a href="/glamping-con-jacuzzi/" class="link-quiet text-navy">Glamping con jacuzzi y piscina privada</a>
   </Split>
