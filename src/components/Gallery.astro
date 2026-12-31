@@ -12,8 +12,8 @@ const { images } = Astro.props;
       <li class="min-w-0">
         <figure>
           <img
-            src={src(img.file, 800)}
-            srcset={srcset(img.file)}
+            src={src(img, 800)}
+            srcset={srcset(img)}
             sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
             alt={img.alt}
             width="1600"

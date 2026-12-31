@@ -10,7 +10,7 @@ import { SITE } from '../../data/site';
 const media = Object.fromEntries(
   CABANAS.map((c) => [
     c.slug,
-    { src: src(c.image.file, 800), srcset: srcset(c.image.file), alt: c.image.alt, label: label(c.image), tagline: c.tagline, size: c.size },
+    { src: src(c.image, 800), srcset: srcset(c.image), alt: c.image.alt, label: label(c.image), tagline: c.tagline, size: c.size },
   ]),
 );
 const clientData = { media, whatsapp: SITE.whatsapp };

@@ -15,8 +15,8 @@ const { image, sizes = '100vw', class: cls = '', priority = false, badge = true 
 
 <div class:list={['relative overflow-hidden bg-linen', cls]}>
   <img
-    src={src(image.file)}
-    srcset={srcset(image.file)}
+    src={src(image)}
+    srcset={srcset(image)}
     sizes={sizes}
     alt={image.alt}
     width="1600"

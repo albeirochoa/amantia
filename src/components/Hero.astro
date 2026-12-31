@@ -18,8 +18,8 @@ const { image, h1, h1Style = 'keyword', display, subtitle, facts, cta, secondary
 
 <section class="relative min-h-[640px] md:min-h-[760px] flex items-end text-bone">
   <img
-    src={src(image.file)}
-    srcset={srcset(image.file)}
+    src={src(image)}
+    srcset={srcset(image)}
     sizes="100vw"
     alt={image.alt}
     width="1600"
@@ -54,5 +54,5 @@ const { image, h1, h1Style = 'keyword', display, subtitle, facts, cta, secondary
       )}
     </div>
   </div>
-  <span class="absolute top-24 md:top-28 right-4 md:right-6 bg-navy/40 px-2.5 py-1 text-[11px] tracking-[0.12em] uppercase text-bone">{label(image)} · proyecto en construcción</span>
+  <span class="absolute top-24 md:top-28 right-4 md:right-6 bg-navy/40 px-2.5 py-1 text-[11px] tracking-[0.12em] uppercase text-bone">{image.kind === 'foto' ? `${label(image)} · ${image.caption}` : `${label(image)} · proyecto en construcción`}</span>
 </section>
