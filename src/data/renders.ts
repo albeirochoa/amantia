@@ -35,6 +35,7 @@ export const FOTOS = {
   bancaMirador: f('fotos/exteriores', 'banca-mirador', 'Banca de madera en el mirador de Amantia, frente a las montañas de Quebradanegra', 'El mirador', 1064, [800, 1600, 2400]),
   cabanaAzulPiscina: f('fotos/cabana-azul', 'cabana-azul-piscina', 'Cabaña de Amantia con fachada de vidrio y piedra, y su piscina privada al frente', 'La cabaña y su piscina', 1064, [800, 1600, 2400], 50),
   piscinaIluminada: f('fotos/cabana-azul', 'piscina-iluminada-hd', 'Piscina privada iluminada frente a una cabaña de Amantia', 'La piscina iluminada', 1064, [800, 1600, 2400], 50),
+  habitacionCama: f('fotos/cabana-azul', 'habitacion-cama', 'Cama doble con cobija azul sobre base de madera flotante, pared en tonos azules y lámparas de mimbre; al fondo, la barra con muro de piedra', 'La habitación', 900, [800, 1600, 2400]),
   // Horizontales
   habitacionCompleta: f('fotos/cabana-azul', 'habitacion-completa', 'Habitación completa de una cabaña de Amantia, con cama doble, sofá y ventanas a la vegetación', 'Habitación', 1064),
   banoEspejo: f('fotos/cabana-azul', 'bano-espejo-vista', 'Baño con espejo redondo que refleja la montaña, lavamanos negro y ducha en vidrio', 'Baño con vista', 1064),
@@ -49,6 +50,7 @@ export const FOTOS = {
   nocheBano: f('fotos/cabana-verde', 'noche-bano', 'Baño de noche con muro de piedra, luz cálida y ducha con tragaluz', 'El baño, de noche', 1600),
   nocheCocineta: f('fotos/cabana-verde', 'noche-cocineta', 'Cocineta de noche con barra, muro de piedra y lámparas encendidas', 'La cocineta, de noche', 1600),
   nochePiscina: f('fotos/cabana-azul', 'noche-piscina', 'Piscina privada iluminada de noche, junto a la terraza de madera', 'La piscina, de noche', 1600),
+  habitacionNoche: f('fotos/cabana-verde', 'habitacion-noche', 'Habitación de noche con luz cálida de las lámparas colgantes, pared en tonos verdes y cama doble', 'La habitación, de noche', 1600),
   nocheCabanaPiscina: f('fotos/cabana-azul', 'noche-cabana-piscina', 'Cabaña de Amantia de noche, con el interior iluminado y la piscina encendida', 'Cabaña y piscina, de noche', 1600),
   // Verticales
   lavamanos: f('fotos/cabana-azul', 'lavamanos-detalle', 'Lavamanos negro sobre mármol, con muro de piedra redondo detrás', 'Lavamanos y piedra', 2407),
