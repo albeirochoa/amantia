@@ -1,13 +1,11 @@
 ---
-import { NAV } from '../data/site';
+import { NAV, CTA, waAttrs } from '../data/site';
 
 export interface Props {
   /** El header va sobre una imagen oscura (texto claro). */
   overImage?: boolean;
-  /** Destino de "Avísenme": #lista si la página tiene el formulario, si no /#lista. */
-  listaHref?: string;
 }
-const { overImage = false, listaHref = '#lista' } = Astro.props;
+const { overImage = false } = Astro.props;
 const path = Astro.url.pathname;
 const tone = overImage ? 'text-bone' : 'text-navy';
 ---
@@ -22,7 +20,7 @@ const tone = overImage ? 'text-bone' : 'text-navy';
           {item.label}
         </a>
       ))}
-      <a href={listaHref} class:list={['btn-outline min-h-[44px] px-5', overImage ? 'border-bone/60' : '']}>Avísenme</a>
+      <a {...waAttrs(CTA.disponibilidad.text, 'header')} class:list={['btn-outline min-h-[44px] px-5 whitespace-nowrap', overImage ? 'border-bone/60' : '']}>Disponibilidad</a>
     </nav>
 
     <!-- Menú móvil sin JavaScript: <details> nativo -->
@@ -36,7 +34,7 @@ const tone = overImage ? 'text-bone' : 'text-navy';
           {NAV.map((item) => (
             <li><a href={item.href} class="block py-4 text-[15px] border-b border-linen">{item.label}</a></li>
           ))}
-          <li class="pt-6"><a href={listaHref} class="btn-primary w-full">Avísenme cuando abran</a></li>
+          <li class="pt-6"><a {...waAttrs(CTA.disponibilidad.text, 'menu_movil')} class="btn-primary w-full">{CTA.disponibilidad.label}</a></li>
         </ul>
       </nav>
     </details>

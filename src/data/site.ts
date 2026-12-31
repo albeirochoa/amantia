@@ -49,6 +49,22 @@ export const NAV = [
 export const waLink = (text: string) =>
   `https://wa.me/${SITE.whatsapp}?text=${encodeURIComponent(text)}`;
 
+// Llamados a acción (dueño, 2026-12-31): reemplazan a "Avísenme cuando abran".
+// Principal: consultar disponibilidad (quien ya tiene fechas). Secundario: pedir información (quien aún no).
+export const CTA = {
+  disponibilidad: { label: 'Consultar disponibilidad', text: 'Hola, quiero consultar disponibilidad en Amantia. Estas son las fechas que tenemos en mente: ' },
+  info: { label: 'Pedir más información', text: 'Hola, quiero más información sobre Amantia.' },
+} as const;
+
+/** Atributos de un enlace a WhatsApp: abre en otra pestaña y se mide como click_whatsapp por origen. */
+export const waAttrs = (text: string, source: string) => ({
+  href: waLink(text),
+  target: '_blank',
+  rel: 'noopener',
+  'data-event': 'click_whatsapp',
+  'data-source': source,
+});
+
 // Decisión del dueño (2026-10-17): Amantia NO enlaza a QuebradaNegra.com, para que el portal
 // se mantenga independiente y ecuánime. No agregar enlaces ni menciones hacia QN.
 // Cuando Amantia menciona el municipio, enlaza a la fuente OFICIAL (verificadas 2026-10-17).

@@ -10,7 +10,7 @@ import { FOTOS } from '../data/renders';
   title="Orígenes · Amantia"
   description="Antes de abrir, cinco parejas vivirán Amantia sin costo. Pre-registro al programa Orígenes."
   noindex
-  mobileCta={{ href: '#lista', label: 'Pre-registrarse' }}
+  mobileCta={{ href: '#disponibilidad', label: 'Pre-registrarse' }}
 >
   <section class="shell pt-10 pb-20 md:pt-16 md:pb-28 grid gap-12 md:grid-cols-2 md:items-center md:gap-20">
     <div>
@@ -18,7 +18,7 @@ import { FOTOS } from '../data/renders';
       <p class="mt-6 font-serif text-[36px] md:text-[54px] leading-[1.15]">Antes de abrir, cinco parejas vivirán Amantia sin costo.</p>
       <p class="mt-8 text-[17px] leading-[1.85] text-ink-muted max-w-md">Su experiencia honesta ayudará a darle forma a Amantia desde adentro.</p>
       <p class="mt-6 font-serif italic text-[20px] text-gold-dark">La selección será privada y curada.</p>
-      <a href="#lista" class="btn-primary mt-10">Pre-registrarse</a>
+      <a href="#disponibilidad" class="btn-primary mt-10">Pre-registrarse</a>
     </div>
     <RenderImage image={FOTOS.camaVistaMontana} priority sizes="(min-width: 768px) 50vw, 100vw" class="aspect-[4/5]" />
   </section>
@@ -46,5 +46,6 @@ import { FOTOS } from '../data/renders';
     button="Pre-registrarse"
     source="origenes"
     waText="Hola, quiero pre-registrarme al programa Orígenes de Amantia."
+    info={false}
   />
 </Base>

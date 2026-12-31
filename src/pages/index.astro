@@ -11,7 +11,7 @@ import Gallery from '../components/Gallery.astro';
 import Faq from '../components/Faq.astro';
 import ListaApertura from '../components/ListaApertura.astro';
 import { FOTOS } from '../data/renders';
-import { SITE, OFICIAL } from '../data/site';
+import { SITE, OFICIAL, CTA } from '../data/site';
 
 const jsonLd = {
   '@context': 'https://schema.org',
@@ -58,7 +58,7 @@ const website = { '@context': 'https://schema.org', '@type': 'WebSite', name: 'A
 const faqs = [
   { q: '¿Qué es Amantia?', a: 'Un refugio de tres cabañas privadas para parejas. Cada cabaña tiene su propia piscina al aire libre, jacuzzi calefactado, cinema privado y un sistema de recuperación corporal.' },
   { q: '¿Dónde queda Amantia?', a: 'En la vereda Casa Vieja, Quebradanegra (Cundinamarca), a 90 km de Bogotá.' },
-  { q: '¿Cuándo abren?', a: 'La obra se estima terminar a finales de 2026. Quienes se inscriban en la lista de apertura recibirán primero las fechas y las tarifas.' },
+  { q: '¿Cuándo abren?', a: 'La obra se estima terminar a finales de 2026. Escríbannos por WhatsApp y les contamos las fechas disponibles y las tarifas.' },
 ];
 ---
 
@@ -75,7 +75,7 @@ const faqs = [
     subtitle="Un refugio para dos."
     facts={['Tres cabañas privadas', 'Piscina y jacuzzi solo para ustedes', 'A 90 km de Bogotá']}
     cta={{ href: '/cabanas/', label: 'Conocer las cabañas' }}
-    secondary={{ href: '#lista', label: 'Avísenme cuando abran' }}
+    secondary={{ label: CTA.disponibilidad.label, wa: CTA.disponibilidad.text }}
   />
   <FactsBar />
 

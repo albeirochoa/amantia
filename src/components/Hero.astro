@@ -1,5 +1,6 @@
 ---
 import { srcset, src, label, type Render } from '../data/renders';
+import { waAttrs } from '../data/site';
 
 export interface Props {
   image: Render;
@@ -10,12 +11,14 @@ export interface Props {
   display?: string;
   subtitle?: string;
   facts?: string[];
-  cta?: { href: string; label: string };
-  secondary?: { href: string; label: string };
+  /** Con `wa` el enlace abre WhatsApp con ese mensaje (y se mide como click_whatsapp). */
+  cta?: { href?: string; label: string; wa?: string };
+  secondary?: { href?: string; label: string; wa?: string };
 }
 const { image, h1, h1Style = 'keyword', display, subtitle, facts, cta, secondary } = Astro.props;
 // Las fotos reales llevan un velo más ligero que los renders, con sombra suave en el texto para que siga legible.
 const foto = image.kind === 'foto';
+const linkAttrs = (l: { href?: string; wa?: string }, source: string) => (l.wa ? waAttrs(l.wa, source) : { href: l.href });
 const VELO = { 30: 'bg-navy/30', 40: 'bg-navy/40', 50: 'bg-navy/50' } as const;
 const velo = foto ? VELO[image.veil ?? 30] : 'bg-navy/60';
 ---
@@ -52,8 +55,8 @@ const velo = foto ? VELO[image.veil ?? 30] : 'bg-navy/60';
       )}
       {(cta || secondary) && (
         <div class="mt-10 flex flex-wrap items-center gap-x-8 gap-y-3">
-          {cta && <a href={cta.href} class="btn-primary">{cta.label}</a>}
-          {secondary && <a href={secondary.href} class="link-quiet text-bone">{secondary.label}</a>}
+          {cta && <a {...linkAttrs(cta, 'hero')} class="btn-primary">{cta.label}</a>}
+          {secondary && <a {...linkAttrs(secondary, 'hero_secundario')} class="link-quiet text-bone">{secondary.label}</a>}
         </div>
       )}
     </div>

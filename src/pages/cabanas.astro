@@ -11,13 +11,14 @@ import Gallery from '../components/Gallery.astro';
 import Faq from '../components/Faq.astro';
 import ListaApertura from '../components/ListaApertura.astro';
 import { FOTOS } from '../data/renders';
+import { CTA } from '../data/site';
 
 const faqs = [
   { q: '¿Cuántas personas por cabaña?', a: 'Dos personas. Las tres cabañas están pensadas para parejas.' },
   { q: '¿Qué tiene cada cabaña?', a: 'Entrada, cocina, habitación con cinema privado desde la cama, baño con tina exenta, un sistema de recuperación corporal y, afuera, terraza con jacuzzi calefactado y piscina privada.' },
   { q: '¿Las tres cabañas son iguales?', a: 'Comparten lo esencial: privacidad, piscina y jacuzzi propios, cinema y recuperación corporal. Cada una tiene su propia vista, y una es un poco más amplia. Los detalles de cada una se publicarán con la apertura.' },
   { q: '¿Admiten niños o mascotas?', a: 'Por confirmar.', pending: true },
-  { q: '¿Se puede preparar una celebración?', a: 'Estamos preparando opciones para aniversarios y pedidas de mano. Se anunciarán a la lista de apertura.' },
+  { q: '¿Se puede preparar una celebración?', a: 'Estamos preparando opciones para aniversarios y pedidas de mano. Escríbannos por WhatsApp y les contamos.' },
 ];
 ---
 
@@ -25,13 +26,13 @@ const faqs = [
   title="Cabañas para parejas cerca a Bogotá · jacuzzi y piscina"
   description="Tres cabañas privadas para dos, cada una con jacuzzi calefactado y piscina propios, cinema privado y recuperación corporal. Quebradanegra, a 90 km de Bogotá."
   headerOverImage
-  mobileCta={{ href: '#lista', label: 'Avísenme' }}
+  mobileCta={{ label: CTA.disponibilidad.label, wa: CTA.disponibilidad.text }}
 >
   <Hero
     image={FOTOS.habitacionCama}
     h1="Cabañas para parejas con jacuzzi y piscina privada"
     display="Tres cabañas. Cada una, solo para dos."
-    cta={{ href: '#lista', label: 'Quiero saber cuándo abren' }}
+    cta={{ label: CTA.disponibilidad.label, wa: CTA.disponibilidad.text }}
   />
   <FactsBar />
   <Breadcrumbs current="Las cabañas" />
@@ -80,5 +81,5 @@ const faqs = [
   </section>
 
   <Faq items={faqs} />
-  <ListaApertura title="Quiero saber cuándo abren." />
+  <ListaApertura />
 </Base>
