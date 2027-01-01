@@ -1,13 +1,13 @@
 ---
 // Barra de datos confirmados que se superpone al hero (ocupa el lugar del buscador de fechas
 // hasta que exista motor de reservas). Solo datos de docs/strategy/datos-amantia.md.
-import { SITE } from '../data/site';
+import { SITE, precioDesde } from '../data/site';
 const f = SITE.facts;
 const items = [
   { value: `${f.cabins}`, label: 'cabañas privadas' },
   { value: `${f.guestsPerCabin}`, label: 'personas por cabaña' },
   { value: `Desde ${f.minSizeM2} m²`, label: 'con terraza' },
-  { value: 'Privados', label: 'jacuzzi y piscina' },
+  { value: precioDesde, label: 'desde, por noche para dos' },
   { value: `${f.kmFromBogota} km`, label: 'de Bogotá' },
 ];
 ---

@@ -11,7 +11,8 @@ import Gallery from '../components/Gallery.astro';
 import Faq from '../components/Faq.astro';
 import ListaApertura from '../components/ListaApertura.astro';
 import { FOTOS } from '../data/renders';
-import { SITE, OFICIAL, CTA, waAttrs } from '../data/site';
+import { SITE, OFICIAL, CTA, waAttrs, precioDesde, INCLUYE } from '../data/site';
+import RenderImage from '../components/RenderImage.astro';
 
 const jsonLd = {
   '@context': 'https://schema.org',
@@ -50,7 +51,8 @@ const jsonLd = {
     '@type': 'Accommodation',
     occupancy: { '@type': 'QuantitativeValue', maxValue: SITE.facts.guestsPerCabin },
   })),
-  // TODO: sameAs (Instagram, Google Business Profile), priceRange cuando existan.
+  priceRange: `Desde COP ${precioDesde} por noche`,
+  // TODO: sameAs (Instagram, Google Business Profile).
 };
 const website = { '@context': 'https://schema.org', '@type': 'WebSite', name: 'Amantia', url: `${SITE.url}/` };
 
@@ -58,6 +60,8 @@ const website = { '@context': 'https://schema.org', '@type': 'WebSite', name: 'A
 const faqs = [
   { q: '¿Qué es Amantia?', a: 'Un refugio de tres cabañas privadas para parejas. Cada cabaña tiene su propia piscina al aire libre, jacuzzi calefactado, cinema privado y un sistema de recuperación corporal.' },
   { q: '¿Dónde queda Amantia?', a: 'En la vereda Casa Vieja, Quebradanegra (Cundinamarca), a 90 km de Bogotá.' },
+  { q: '¿Cuánto cuesta la noche?', a: `Desde ${precioDesde} por noche, para dos personas. Escríbannos por WhatsApp con sus fechas y les confirmamos la tarifa.` },
+  { q: '¿Qué incluye la estadía?', a: INCLUYE.faq },
   { q: '¿Ya se puede reservar?', a: 'Sí. Escríbannos por WhatsApp con las fechas que tienen en mente y les confirmamos disponibilidad y tarifa.' },
 ];
 ---
@@ -74,8 +78,8 @@ const faqs = [
     h1Style="brand"
     subtitle="Un refugio para dos."
     facts={['Tres cabañas privadas', 'Piscina y jacuzzi solo para ustedes', 'A 90 km de Bogotá']}
-    cta={{ href: '/cabanas/', label: 'Conocer las cabañas' }}
-    secondary={{ label: CTA.disponibilidad.label, wa: CTA.disponibilidad.text }}
+    cta={{ label: CTA.disponibilidad.label, wa: CTA.disponibilidad.text }}
+    secondary={{ href: '/cabanas/', label: 'Conocer las cabañas' }}
   />
   <FactsBar />
 
@@ -90,13 +94,13 @@ const faqs = [
     <a href="/cabanas/" class="link-quiet text-navy">Ver las cabañas</a>
   </Split>
 
-  <section class="bg-sand py-24 md:py-32">
+  <section class="bg-sand pt-24 md:pt-32 pb-16 md:pb-20">
     <div class="shell">
       <SectionIntro eyebrow="Las cabañas" title="Tres cabañas. Cada una, solo para dos.">
         Cada una con su propia vista.
       </SectionIntro>
       <CabinCards />
-      <div class="mt-12"><a href="/cabanas/" class="link-quiet">Conocer las cabañas</a></div>
+      <div class="mt-10"><a href="/cabanas/" class="link-quiet">Conocer las cabañas</a></div>
     </div>
   </section>
 
@@ -104,7 +108,7 @@ const faqs = [
     <SectionIntro eyebrow="El proyecto" title="Japandi tropical: piedra, madera y luz cálida.">
       Muros de piedra natural, maderas en tono nogal, pisos de microcemento y fibras naturales.
     </SectionIntro>
-    <Gallery images={[FOTOS.camaVistaMontana, FOTOS.habitacionCama, FOTOS.banoEspejo, FOTOS.cocinetaLamparas, FOTOS.nocheBano, FOTOS.cabanaTerraza]} />
+    <Gallery images={[FOTOS.habitacionCama, FOTOS.banoEspejo, FOTOS.cocinetaLamparas, FOTOS.habitacionNoche, FOTOS.jacuzziPalmas, FOTOS.nochePiscina]} />
   </section>
 
   <Split image={FOTOS.piscinaAmanecer} imageSide="right" tone="dark" eyebrow="El lugar" title="Otro clima, a 90 km de Bogotá." id="lugar">
@@ -117,7 +121,8 @@ const faqs = [
     <div>
       <p class="eyebrow">Para celebrar</p>
       <p class="mt-4 font-serif text-[26px] leading-[1.4]">Un aniversario. Una pregunta importante.</p>
-      <p class="mt-4 text-[16px] leading-[1.8] text-ink-muted">Dos personas, una cabaña privada y el tiempo suficiente para volver a estar.</p>
+      <p class="mt-4 text-[16px] leading-[1.8] text-ink-muted">Dos personas, una cabaña privada y el tiempo suficiente para volver a estar. Cuéntennos qué están planeando y lo preparamos con ustedes.</p>
+      <a {...waAttrs(CTA.sorpresa.text, 'celebrar')} class="link-quiet mt-2">{CTA.sorpresa.label}</a>
     </div>
     <div>
       <p class="eyebrow">Reservas</p>
@@ -127,12 +132,8 @@ const faqs = [
     </div>
   </section>
 
-  <section class="bg-cream py-24 md:py-32 text-center">
-    <div class="shell">
-      <p class="eyebrow">Amantia</p>
-      <p class="mt-6 font-serif italic text-[30px] md:text-[44px] leading-[1.35]">{SITE.tagline}</p>
-    </div>
-  </section>
+  <!-- Foto a sangre (reemplaza la banda con la consigna, que ya aparece arriba y en el pie) -->
+  <RenderImage image={FOTOS.bancaMirador} sizes="100vw" class="h-[56vh] min-h-[360px] md:h-[72vh]" />
 
   <Faq items={faqs} />
   <ListaApertura />

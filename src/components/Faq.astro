@@ -4,8 +4,10 @@ export interface Props {
   items: { q: string; a: string; pending?: boolean }[];
   eyebrow?: string;
   title?: string;
+  /** Ancla de la sección (el menú enlaza a /#preguntas). */
+  id?: string;
 }
-const { items, eyebrow = 'Antes de llegar', title = 'Preguntas frecuentes' } = Astro.props;
+const { items, eyebrow = 'Antes de llegar', title = 'Preguntas frecuentes', id = 'preguntas' } = Astro.props;
 // Las respuestas pendientes (TODO) no se muestran ni se marcan en schema.
 const visible = items.filter((i) => !i.pending);
 const ld = {
@@ -19,7 +21,7 @@ const ld = {
 };
 ---
 
-<section class="shell py-24 md:py-32 grid gap-10 md:grid-cols-[1fr_1.4fr] md:gap-20">
+<section id={id} class="shell scroll-mt-24 py-20 md:py-24 grid gap-10 md:grid-cols-[1fr_1.4fr] md:gap-20">
   <div>
     <p class="eyebrow">{eyebrow}</p>
     <h2 class="mt-4 font-serif font-normal text-[34px] md:text-5xl leading-[1.15]">{title}</h2>

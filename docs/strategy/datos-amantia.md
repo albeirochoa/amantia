@@ -28,12 +28,14 @@ Toda afirmación de hecho en el sitio, en el schema o en el copy debe salir de a
 | Ubicación en el PDF | El PDF dice "Villeta": es una referencia del arquitecto. **La ubicación oficial es Quebradanegra** (no copiar "Villeta") | — | — |
 | Productores locales | Existen (café, leche, tienda), pero **no se pueden nombrar** | `CONFIRMED` sin permiso de nombre | Dueño (2026-10-13) |
 | WhatsApp | +57 312 631 1226 (wa.me/573126311226). Canal de la lista de apertura y de Orígenes mientras no haya sistema de captura | `CONFIRMED` | Dueño (2026-10-15) |
-| Tarifa, paquetes | — | `TODO` | |
-| Entrega de obra (publicable) | "La obra se estima terminar a finales de 2026" (aprobado publicar el estimado, 2026-10-15) | `CONFIRMED` como estimado | Dueño |
+| Tarifa | **Desde $649.000 por noche, para dos** (COP). Tabla por días/temporada y qué incluye: `TODO` | `CONFIRMED` (desde) | Dueño (2027-01-01) |
+| Incluido | Detalle de bienvenida: 2 cápsulas Nespresso, 2 cervezas, palomitas, 2 botellas de agua, sales y espuma para jacuzzi. Cocina: aceite, sal, azúcar, stevia, papel de cocina. A la venta en la cabaña: cervezas, vino tinto y espumoso, otros tragos, snacks dulces y salados, gaseosas y agua. Opcionales en estudio (papas, gomitas, Oreo, frutos secos): no publicar | `CONFIRMED` como idea inicial (puede cambiar) | Dueño (2027-01-01) |
+| Paquetes | — | `TODO` | |
+| Apertura | Abierta y recibiendo reservas desde el 2027-01-01 | `CONFIRMED` | Dueño |
 
 ## Posicionamiento de precio y cliente (dueño, 2026-10-17)
 
-- **Precio más alto** que los glampings de la zona; **perfil de cliente más alto**: parejas de 30–55 que pagan por privacidad, espacio y diseño. Tarifa exacta: `TODO`.
+- **Precio más alto** que los glampings de la zona; **perfil de cliente más alto**: parejas de 30–55 que pagan por privacidad, espacio y diseño. Tarifa: desde $649.000 por noche para dos (dueño, 2027-01-01).
 - **No competir por precio:** no usar en el copy ni perseguir búsquedas de "económico", "barato" o "precios económicos" (esas son de la guía de precios de QuebradaNegra.com).
 - **No compararse nombrando competidores.** Mostrar hechos verificables (piscina privada, desde 72 m² con terraza, cinema, recuperación corporal) y dejar que el cliente compare.
 - Los vecinos son **complementarios**, no rivales directos: un destino conocido beneficia a todos (principio de QuebradaNegra.com neutral).

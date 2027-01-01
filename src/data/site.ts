@@ -23,6 +23,7 @@ export const SITE = {
     kmToVilletaStraight: 14, // 13,9 km en línea recta
     dayTempC: 28,
     nightTempC: 17,
+    priceFromCop: 649000, // CONFIRMED (dueño, 2027-01-01): desde, por noche, para dos
   },
   // false = la lista de apertura usa WhatsApp; true = formulario (cuando exista el sistema de captura).
   captureEnabled: false,
@@ -40,19 +41,29 @@ export const SITE = {
 export const NAV = [
   { href: '/cabanas/', label: 'Las cabañas' },
   { href: '/glamping-con-jacuzzi/', label: 'Jacuzzi y piscina' },
-  { href: '/glamping-cerca-de-bogota/', label: 'Desde Bogotá' },
-  { href: '/glamping-cerca-de-villeta/', label: 'Cerca de Villeta' },
+  { href: '/glamping-en-quebradanegra/', label: 'Ubicación' },
+  { href: '/#preguntas', label: 'Preguntas' },
 ];
 
 /** Enlace de WhatsApp con mensaje prellenado. */
 export const waLink = (text: string) =>
   `https://wa.me/${SITE.whatsapp}?text=${encodeURIComponent(text)}`;
 
+/** Precio de referencia: "$649.000". */
+/** Lo incluido (idea inicial del dueño, 2027-01-01; puede cambiar): ver docs/strategy/datos-amantia.md. */
+export const INCLUYE = {
+  corto: 'Incluye un detalle de bienvenida y sales para el jacuzzi.',
+  faq: 'Al llegar encuentran un detalle de bienvenida: dos cápsulas de café Nespresso, dos cervezas, palomitas, dos botellas de agua, y sales y espuma para el jacuzzi. En la cocina hay aceite, sal, azúcar, stevia y papel de cocina. En la cabaña también hay cervezas, vino, gaseosas y snacks a la venta.',
+};
+
+export const precioDesde = `$${SITE.facts.priceFromCop.toLocaleString('es-CO')}`;
+
 // Llamados a acción (dueño, 2026-12-31): reemplazan a "Avísenme cuando abran".
 // Principal: consultar disponibilidad (quien ya tiene fechas). Secundario: pedir información (quien aún no).
 export const CTA = {
   disponibilidad: { label: 'Consultar disponibilidad', text: 'Hola, quiero consultar disponibilidad en Amantia. Estas son las fechas que tenemos en mente: ' },
   info: { label: 'Pedir más información', text: 'Hola, quiero más información sobre Amantia.' },
+  sorpresa: { label: 'Planear una sorpresa', text: 'Hola, queremos planear una sorpresa en Amantia (aniversario o pedida de mano). ¿Nos ayudan a organizarla?' },
 } as const;
 
 /** Atributos de un enlace a WhatsApp: abre en otra pestaña y se mide como click_whatsapp por origen. */
