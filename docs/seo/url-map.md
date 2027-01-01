@@ -33,7 +33,7 @@ Si no se cumplen, la búsqueda va como **sección** de una URL existente.
 | `/glamping-con-jacuzzi/` | Glamping con jacuzzi y piscina privada cerca a Bogotá | glamping con jacuzzi 480 · glamping con piscina 110 · glamping con jacuzzi privado 90 · glamping con piscina privada 90 | El jacuzzi y la piscina privados |
 | `/glamping-en-quebradanegra/` | Glamping en Quebradanegra, Cundinamarca · Amantia | glamping quebradanegra / glamping en quebradanegra (volumen bajo; QN tiene 20 impr., pos. 8,5) | **Dónde está Amantia**: vereda Casa Vieja, municipio, altitud, clima, entorno. **Excepción aprobada por el dueño (2026-10-17):** página de ubicación real de la propiedad (entidad local), no cumple ≥300/mes. Convive con el directorio de QN (`/quebrada-negra/glamping/`). Desambigua a Amantia del negocio vecino "Glamping Quebradanegra" |
 | `/glamping-cerca-de-villeta/` | Glamping Villeta · privado y con jacuzzi, en Quebradanegra | glamping Villeta 1.600 · glamping en Villeta 390 | La cercanía a Villeta (sin "cabañas en Villeta", que es de QN) |
-| `/origenes/` | — | — (campaña, `noindex`) | Pre-registro de las 5 parejas |
+| ~~`/origenes/`~~ | — | — | Retirada el 2027-01-01 (301 a `/`, ver `redirects.md`) |
 | `/politica-de-privacidad/` | — | — | Legal |
 | `/404` | — | — | ✅ existe |
 

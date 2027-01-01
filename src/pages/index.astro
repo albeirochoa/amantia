@@ -11,7 +11,7 @@ import Gallery from '../components/Gallery.astro';
 import Faq from '../components/Faq.astro';
 import ListaApertura from '../components/ListaApertura.astro';
 import { FOTOS } from '../data/renders';
-import { SITE, OFICIAL, CTA } from '../data/site';
+import { SITE, OFICIAL, CTA, waAttrs } from '../data/site';
 
 const jsonLd = {
   '@context': 'https://schema.org',
@@ -58,7 +58,7 @@ const website = { '@context': 'https://schema.org', '@type': 'WebSite', name: 'A
 const faqs = [
   { q: '¿Qué es Amantia?', a: 'Un refugio de tres cabañas privadas para parejas. Cada cabaña tiene su propia piscina al aire libre, jacuzzi calefactado, cinema privado y un sistema de recuperación corporal.' },
   { q: '¿Dónde queda Amantia?', a: 'En la vereda Casa Vieja, Quebradanegra (Cundinamarca), a 90 km de Bogotá.' },
-  { q: '¿Cuándo abren?', a: 'La obra se estima terminar a finales de 2026. Escríbannos por WhatsApp y les contamos las fechas disponibles y las tarifas.' },
+  { q: '¿Ya se puede reservar?', a: 'Sí. Escríbannos por WhatsApp con las fechas que tienen en mente y les confirmamos disponibilidad y tarifa.' },
 ];
 ---
 
@@ -93,7 +93,7 @@ const faqs = [
   <section class="bg-sand py-24 md:py-32">
     <div class="shell">
       <SectionIntro eyebrow="Las cabañas" title="Tres cabañas. Cada una, solo para dos.">
-        Cada una con su propia vista. Los detalles de cada cabaña se anunciarán con la apertura.
+        Cada una con su propia vista.
       </SectionIntro>
       <CabinCards />
       <div class="mt-12"><a href="/cabanas/" class="link-quiet">Conocer las cabañas</a></div>
@@ -113,21 +113,17 @@ const faqs = [
     <a href="/glamping-en-quebradanegra/" class="link-quiet text-bone">Dónde estamos en Quebradanegra</a>
   </Split>
 
-  <section class="shell py-24 md:py-32 grid gap-14 md:grid-cols-3 md:gap-12">
+  <section class="shell py-24 md:py-32 grid gap-14 md:grid-cols-2 md:gap-12">
     <div>
       <p class="eyebrow">Para celebrar</p>
       <p class="mt-4 font-serif text-[26px] leading-[1.4]">Un aniversario. Una pregunta importante.</p>
       <p class="mt-4 text-[16px] leading-[1.8] text-ink-muted">Dos personas, una cabaña privada y el tiempo suficiente para volver a estar.</p>
     </div>
     <div>
-      <p class="eyebrow">La obra hoy</p>
-      <p class="mt-4 font-serif text-[26px] leading-[1.4]">En construcción.</p>
-      <p class="mt-4 text-[16px] leading-[1.8] text-ink-muted">Las tres cabañas se están terminando; la obra se estima terminar a finales de 2026. Las fotos de esta página son reales, tomadas en diciembre de 2026.</p>
-    </div>
-    <div>
-      <p class="eyebrow">Orígenes</p>
-      <p class="mt-4 font-serif text-[26px] leading-[1.4]">Antes de abrir, cinco parejas vivirán Amantia sin costo.</p>
-      <a href="/origenes/" class="link-quiet mt-2">Conocer Orígenes</a>
+      <p class="eyebrow">Reservas</p>
+      <p class="mt-4 font-serif text-[26px] leading-[1.4]">Ya pueden venir.</p>
+      <p class="mt-4 text-[16px] leading-[1.8] text-ink-muted">Escríbannos por WhatsApp con sus fechas y les confirmamos disponibilidad. Las fotos de esta página son reales, tomadas en diciembre de 2026.</p>
+      <a {...waAttrs(CTA.disponibilidad.text, 'bloque_reservas')} class="link-quiet mt-2">{CTA.disponibilidad.label}</a>
     </div>
   </section>
 

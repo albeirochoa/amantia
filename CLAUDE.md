@@ -1,6 +1,6 @@
 # Amantia · Contexto del Proyecto
 
-Este es el sitio web de **Amantia**, un refugio para parejas en Quebradanegra, Cundinamarca, Colombia. Esta primera fase es el coming soon para capturar pre-registros del programa Orígenes.
+Este es el sitio web de **Amantia**, un refugio para parejas en Quebradanegra, Cundinamarca, Colombia. Desde el 2027-01-01 Amantia está abierta y recibe reservas por WhatsApp ("Consultar disponibilidad"). El programa Orígenes se cerró y `/origenes/` redirige a `/`.
 
 ## Reglas globales y estrategia (Agent Pack)
 
@@ -104,7 +104,7 @@ Nunca commitear `.env`. Usar `.env.example` como plantilla.
 3. **No animaciones llamativas** — todo lo más, fade-in muy lento (>800ms)
 4. **No bullet points en copy editorial** — prosa, no listas
 5. **No CTAs gritones** — el botón dorado es suficiente, sin glow ni pulse
-6. **Frase "Antes de abrir, cinco parejas..."** es central a la propuesta de Orígenes, no parafrasear
+6. ~~Frase de Orígenes~~: programa cerrado el 2027-01-01; no volver a usar "Antes de abrir..."
 
 ## Próximos hitos del proyecto
 

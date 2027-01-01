@@ -42,7 +42,6 @@ export const NAV = [
   { href: '/glamping-con-jacuzzi/', label: 'Jacuzzi y piscina' },
   { href: '/glamping-cerca-de-bogota/', label: 'Desde Bogotá' },
   { href: '/glamping-cerca-de-villeta/', label: 'Cerca de Villeta' },
-  { href: '/origenes/', label: 'Orígenes' },
 ];
 
 /** Enlace de WhatsApp con mensaje prellenado. */
