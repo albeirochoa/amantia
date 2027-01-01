@@ -40,11 +40,15 @@ const jsonLd = {
     containedInPlace: { '@type': 'AdministrativeArea', name: 'Cundinamarca', sameAs: OFICIAL.wikipediaCundinamarca },
   },
   numberOfRooms: SITE.facts.cabins,
+  checkinTime: '15:00',
+  checkoutTime: '12:00',
   amenityFeature: [
     { '@type': 'LocationFeatureSpecification', name: 'Jacuzzi calefactado privado', value: true },
     { '@type': 'LocationFeatureSpecification', name: 'Piscina privada al aire libre', value: true },
     { '@type': 'LocationFeatureSpecification', name: 'Cinema privado', value: true },
     { '@type': 'LocationFeatureSpecification', name: 'Sistema de recuperación corporal', value: true },
+    { '@type': 'LocationFeatureSpecification', name: 'Parqueadero', value: true },
+    { '@type': 'LocationFeatureSpecification', name: 'Wifi (Starlink)', value: true },
   ],
   // Sin nombres ni m² hasta que sean definitivos (nombres provisionales; área por aclarar).
   containsPlace: Array.from({ length: SITE.facts.cabins }, () => ({
@@ -62,6 +66,9 @@ const faqs = [
   { q: '¿Dónde queda Amantia?', a: 'En la vereda Casa Vieja, Quebradanegra (Cundinamarca), a 90 km de Bogotá.' },
   { q: '¿Cuánto cuesta la noche?', a: `Desde ${precioDesde} por noche, para dos personas. Escríbannos por WhatsApp con sus fechas y les confirmamos la tarifa.` },
   { q: '¿Qué incluye la estadía?', a: INCLUYE.faq },
+  { q: '¿A qué hora es la entrada y la salida?', a: 'La entrada es desde las 3:00 p. m. y la salida, hasta las 12:00 del mediodía.' },
+  { q: '¿Hay parqueadero?', a: 'Sí, hay parqueadero.' },
+  { q: '¿Hay wifi?', a: 'Sí, hay wifi por Starlink.' },
   { q: '¿Ya se puede reservar?', a: 'Sí. Escríbannos por WhatsApp con las fechas que tienen en mente y les confirmamos disponibilidad y tarifa.' },
 ];
 ---

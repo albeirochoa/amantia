@@ -30,6 +30,10 @@ Toda afirmación de hecho en el sitio, en el schema o en el copy debe salir de a
 | WhatsApp | +57 312 631 1226 (wa.me/573126311226). Canal de la lista de apertura y de Orígenes mientras no haya sistema de captura | `CONFIRMED` | Dueño (2026-10-15) |
 | Tarifa | **Desde $649.000 por noche, para dos** (COP). Tabla por días/temporada y qué incluye: `TODO` | `CONFIRMED` (desde) | Dueño (2027-01-01) |
 | Incluido | Detalle de bienvenida: 2 cápsulas Nespresso, 2 cervezas, palomitas, 2 botellas de agua, sales y espuma para jacuzzi. Cocina: aceite, sal, azúcar, stevia, papel de cocina. A la venta en la cabaña: cervezas, vino tinto y espumoso, otros tragos, snacks dulces y salados, gaseosas y agua. Opcionales en estudio (papas, gomitas, Oreo, frutos secos): no publicar | `CONFIRMED` como idea inicial (puede cambiar) | Dueño (2027-01-01) |
+| Entrada y salida | Check-in desde las 3:00 p. m.; check-out hasta las 12:00 m. | `CONFIRMED` | Dueño (2027-01-01) |
+| Parqueadero | Sí | `CONFIRMED` | Dueño (2027-01-01) |
+| Wifi | Sí, por Starlink | `CONFIRMED` | Dueño (2027-01-01) |
+| Mascotas, niños, cancelación, tiempo de viaje, vía, recuperación corporal | En definición | `TODO` | Dueño (2027-01-01) |
 | Paquetes | — | `TODO` | |
 | Apertura | Abierta y recibiendo reservas desde el 2027-01-01 | `CONFIRMED` | Dueño |
 
